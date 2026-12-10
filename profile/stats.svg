@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">J&#233;rome Eertmans&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1523, Total Commits  (last year) : 716, Total PRs: 978, Total Issues: 266, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 1524, Total Commits  (last year) : 716, Total PRs: 978, Total Issues: 266, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 10.004457674148364;
+        stroke-dashoffset: 10.002765850237429;
       }
     }
   
